@@ -64,7 +64,8 @@ http://hls1.sua.tv/live/globotvbahiafhdbr2/s.m3u8
 #EXTINF:-1 tvg-id="GLOBO SÃO PAULO" tvg-name="GLOBO SÃO PAULO" tvg-logo="https://i.imgur.com/Lk493tt.png" group-title="Canais | GLOBO",Globo Goiás HD
 
 
-#EXTINF:-1 tvg-id="GLOBO SÃO PAULO" tvg-name="GLOBO SÃO PAULO" tvg-logo="https://i.imgur.com/yXtsRbZ.png" group-title="Canais | GLOBO",Globo Manaus HD
+#EXTINF:-1 tvg-id="GLOBO SÃO PAULO" tvg-name="GLOBO SÃO PAULO" tvg-logo="https://i.imgur.com/yXtsRbZ.png" group-title="Canais | GLOBO",Rede Amazonica Manaus HD
+https://live-01.edge-tim-mao-am.video.globo.com/j/eyJhbGciOiJSUzUxMiIsImtpZCI6IjEiLCJ0eXAiOiJKV1QifQ.eyJjb3VudHJ5X2NvZGUiOiJCUiIsImRvbWFpbiI6ImxpdmUtMDEuZWRnZS10aW0tbWFvLWFtLnZpZGVvLmdsb2JvLmNvbSIsImV4cCI6MTc5NjAyMTE1MSwiaWF0IjoxNzk1OTk5NTUxLCJpc3MiOiJwbGF5YmFjay1hcGktcHJvZC1nY3AiLCJvd25lciI6ImUzYTA3NGQxLTRlMzktNDBjZC04NjA3LTI3NDM4NTI1MGM1ZCIsInBhdGgiOiIvbGl2ZS9mKGk9MikvZ2xvYm8tbWFuL3BsYXlsaXN0Lm0zdTgifQ.OGy_rR_cBvlHEjmYTE5nuqYA6TZOkZTYXgRH8KCpJag1RWBn93Obi8tQKV-8m6Rrf0uRje4RZ4GrUIBLv9ByDu8-nBRY_KXDZNTBAGDjwUx14UpMIeGbTxjhLcorWqPUm4A0ohWb0ZE-aGDvcb8ayJ5GxbiEkPRAiLdLtpY4svhk6lZ5bf2Bm9aS3ijXt4VL4CKjIiyXg6zGYqYCCrGS8w6LiQwAw2f6863scnFSXuezSOIgt10i0GsiNzYWpdiQ1qiU1dvA97DYiup3FwlJqHMlFt21BVv8DpJC5FY_R1FPkfXkqDs_lTo5VtANe_l2RjctM9DQ155njloc56bSnw/live/f(i=2)/globo-man/playlist.m3u8?custom_asset_key=globo-man_hls_v2&network_code=95377733&stream_id=39b935d2-2073-412b-aa20-0dd539ccd9b5:SCL2
 
 
 #EXTINF:-1 tvg-id="GLOBO SÃO PAULO" tvg-name="GLOBO SÃO PAULO" tvg-logo="https://i.imgur.com/yXtsRbZ.png" group-title="Canais | GLOBO",Rede Amazonica Porto Velho HD
